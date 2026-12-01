@@ -26,6 +26,8 @@ Explore aircraft, rain radar and regional temperatures on the Tab5’s 1280 × 7
 
 [Hardware references, battery and sensor documentation](docs/hardware.md)
 
+![Flight Tab 1.0.0 on the development unit showing 24.5 °C, 37% humidity and 1022.6 hPa from the ENV III.](docs/images/instruments.png)
+
 ## Display and touch
 
 Open **Settings → Display** to set brightness, volume, screen timeout, theme and language. For a consistent touch offset, open calibration, tap the four targets and then the verification point. Save to apply the correction after reboot. Use the factory option to clear it.

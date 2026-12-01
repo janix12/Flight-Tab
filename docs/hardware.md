@@ -18,6 +18,8 @@ A használt külső egység a **Unit ENV III**. Csatlakoztasd a négyeres Grove 
 
 Connect the separate ENV III to Port.A using its four-wire Grove cable. The SHT30 measures temperature and relative humidity; the QMP6988 measures atmospheric pressure. Use Instruments to read all three. For a missing reading, reseat the cable and restart the tablet so the firmware probes the sensor again. [ENV III specifications](https://docs.m5stack.com/en/unit/envIII)
 
+![Flight Tab 1.0.0 · ENV III, SHT30 és QMP6988 a Műszerek lapon](images/instruments.png)
+
 ## Térkép és adatszolgáltatók · Map and data providers
 
 A helyi térkép és az ENV III mérései internet nélkül is elérhetők. Az élő forgalom, időjárás és felhőből letöltött térképfrissítések hálózatot igényelnek. A térképközéppont vagy a lekért terület az adott szolgáltatóhoz kerül. Az SD-kártyás napló és a mentett Wi-Fi profilok a készüléken maradnak.

@@ -26,6 +26,8 @@ A Flight Tab az 5 hüvelykes, 1280 × 720-as érintőkijelzőn mutatja a körny�
 
 [Hardver, akkumulátor, érzékelő és gyártói kézikönyvek](docs/hardware.md)
 
+![A kiadott Flight Tab a csatlakoztatott ENV III adatait mutatja. Hőmérséklet 24,5 °C, páratartalom 37%, légnyomás 1022,6 hPa.](docs/images/instruments.png)
+
 ## Érintés és kijelző
 
 A térképet húzással mozgathatod, a **+ / −** gombokkal nagyíthatod. Az óra melletti körív az aktuális térképréteg következő frissítéséig hátralévő időt mutatja. Szövegmezőre koppintva a teljes szélességű billentyűzet jelenik meg. A magyar kiosztáson közvetlenül elérhetők az ékezetes betűk. A **123** és az **ABC** vált a számok és a betűk között.
