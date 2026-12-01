@@ -1,0 +1,10 @@
+* text=auto
+*.bin binary
+*.FDM binary
+*.fdm binary
+*.vlw binary
+*.ttf binary
+*.png binary
+*.json text eol=lf
+*.js text eol=lf
+*.txt text eol=lf

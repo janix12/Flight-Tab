@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "chip": "ESP32-P4",
+  "parts": {
+    "bootloader": {
+      "file": "FlightTab-bootloader.bin",
+      "address": 8192,
+      "size": 21472,
+      "sha256": "080a739f3145948cafdf71bcc1dfb3a2d262b1916684a013dff3cf2c358b7bde",
+      "md5": "9a205d1e43452ee70ba42e1ed2319033"
+    },
+    "partitions": {
+      "file": "FlightTab-partitions.bin",
+      "address": 32768,
+      "size": 3072,
+      "sha256": "adaac49bdee1220e72d5135f42b1a0fa8d60cd605722e40e4c8fd04ebebeff4b",
+      "md5": "9d8b6596b256cdbaf0668c1221120b70"
+    },
+    "app": {
+      "file": "FlightTab-app.bin",
+      "address": 65536,
+      "size": 2133792,
+      "sha256": "0cfaf2a76a7883cd2777db51bf18e8245c1c10654994e23eb22f92637ae7ae4d",
+      "md5": "b8840e7a598fe7a3d0030b8c15abd010"
+    },
+    "world": {
+      "file": "WORLD.FDM",
+      "address": 7143424,
+      "size": 5837348,
+      "sha256": "0f3c42aedadffce775ba11234823b7a92b51ca6e20f9dce32e784ab618ea6550",
+      "md5": "821e3ada2e04169fea34079c9ca5c0d1"
+    },
+    "boot_app0": {
+      "file": "FlightTab-boot_app0.bin",
+      "address": 57344,
+      "size": 8192,
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+      "md5": "e6327541e2dc394ca2c3b3280ac0f39f"
+    }
+  }
+}
